@@ -1,0 +1,9 @@
+variable "ovh_application_key" {}
+variable "ovh_application_secret" {}
+variable "ovh_consumer_key" {}
+variable "ovh_service_name" {}
+variable "openstack_user" {}
+variable "openstack_password" {}
+variable "openstack_tenant" {}
+variable "openstack_auth_url" {}
+variable "openstack_domain_name" {}
